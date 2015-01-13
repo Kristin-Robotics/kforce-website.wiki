@@ -44,7 +44,7 @@ The website should now work in your web browser. If you have set the site up und
 Theme
 -----
 
-The theme is located at theme/oasis and is where you will probably make all of your changes. LESS is the chosen CSS preprocessor, and minification and content hashing is all managed by gulp. In `config.yml` there is some basic configuration (check Bolt docs), `gulpfile.js` has all of the code for the automated build process, and all of your code is put in the `src` directory for deployment in `dist`. 
+The theme is located at theme/kforce and is where you will probably make all of your changes. LESS is the chosen CSS preprocessor, and minification and content hashing is all managed by gulp. In `config.yml` there is some basic configuration (check Bolt docs), `gulpfile.js` has all of the code for the automated build process, and all of your code is put in the `src` directory for deployment in `dist`. 
 
 You can build using `gulp build`, but to watch the filesystem and automatically rebuild on changes, run `gulp watch`. Adding the `--dist` flag will make sure everything is minified, ready for production.
 
