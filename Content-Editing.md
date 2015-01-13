@@ -1,0 +1,1 @@
+This website needs to be maintained somehow, and that's where all of the users come in. If you are a website editor at K Force, you should have a login with a username and password by now. Navigate to the [Bolt panel](http://kforce.org.nz/bolt/) to log in and start editing content!
