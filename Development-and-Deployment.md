@@ -7,7 +7,7 @@ Aside from Bolt, which is fairly new, all of the technologies used in making thi
 Setup
 -----
 
-Let's assume you know very little about these technologies. You'll need to have Git installed - (see our tutorial about setting that up)[http://kforce.org.nz/resource/github-tutorial-how-to-use-github-when-programming-in-a-team].
+Let's assume you know very little about these technologies. You'll need to have Git installed - [see our tutorial about setting that up](http://kforce.org.nz/resource/github-tutorial-how-to-use-github-when-programming-in-a-team).
 
 What you must do is clone this repository. You can do this in a GUI (like GitHub for Windows or SourceTree), but here's a command line solution.
 
